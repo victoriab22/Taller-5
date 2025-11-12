@@ -1,0 +1,189 @@
+
+:root {
+  --fondo: #121217;
+  --panel: #2b2d3a;
+  --panel-oscuro: #1e1f26;
+  --color-principal: #ffb400;
+  --texto-suave: #cfcfcf;
+  --bordes-redondeados: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #121217;
+  color: #fff;
+}
+
+
+.encabezado {
+  background-color:#121217;
+  text-align: center;
+  padding: 25px 0;
+}
+
+.encabezado-contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo-dragon {
+  width: 250px;
+  margin-bottom: 10px;
+}
+
+.titulo-pagina {
+  color:#ffb400 ;
+  font-size: 28px;
+  margin: 0;
+}
+
+.texto-descriptivo {
+  margin-top: 5px;
+}
+
+.contenedor-personajes {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 22px;
+}
+
+.tarjeta-personaje {
+  background-color: #2b2d3a;
+  border-radius: 3%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tarjeta-personaje:hover {
+  transform: scale(1.05);
+
+}
+
+.tarjeta-personaje img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain; 
+  background-color: #fff;
+}
+
+.tarjeta-cuerpo {
+  padding: 12px;
+  text-align: left;
+}
+
+.tarjeta-cuerpo h3 {
+  color:#ffb400;
+  margin-bottom: 5px;
+}
+
+.tarjeta-cuerpo p {
+  margin: 2px 0;
+  font-size: 13px;
+}
+
+.contenedor-detalle {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background: var(--panel);
+  border-radius: 2%;
+}
+
+.encabezado-detalle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.encabezado-detalle img {
+  width: 250px;
+  border-radius: 10px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.info-principal {
+  flex: 1;
+}
+
+.info-principal h2 {
+  margin: 0 0 8px;
+}
+
+.info-principal p {
+  margin: 4px 0;
+}
+
+.titulo-seccion {
+  margin-top: 25px;
+  font-size: 20px;
+}
+
+.contenedor-planeta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.contenedor-planeta img {
+  width: 120px;
+  border-radius: 8px;
+  object-fit: contain;
+  background: #fff;
+}
+
+.contenedor-transformaciones {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 15px;
+   
+}
+
+.tarjeta-transformacion {
+  background-color: var(--panel-oscuro);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  
+}
+
+.tarjeta-transformacion img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 8px;
+   
+}
+
+.tarjeta-transformacion h4 {
+  margin: 8px 0 2px;
+    color:#ffb400;
+}
+
+.tarjeta-transformacion p {
+
+  margin: 0;
+  font-size: 13px;
+}
+
+.pie-pagina {
+  text-align: center;
+  padding: 18px;
+  color: #bdbdbd;
+}
+
